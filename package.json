@@ -1,0 +1,12 @@
+{
+  "name": "urban-transport-map",
+  "version": "1.0.0",
+  "description": "UI generator for time tracking of urban transportation",
+  "license": "ISC",
+  "author": "Prezotto, R.",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
