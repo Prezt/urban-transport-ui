@@ -1,7 +1,8 @@
 import type { Collection, Document } from "mongodb";
 import { getDb } from "./mongo";
+import type { Station } from "@/domain/types";
 
-export type StationDoc = Document;
+export type StationDoc = Station;
 export type RouteDoc = Document;
 export type TransferDoc = Document;
 
