@@ -14,7 +14,7 @@ export function DetailPanel() {
       {!selection ? (
         <div className="text-neutral-400 text-sm">Nothing selected.</div>
       ) : selection.kind === "station" ? (
-        <StationForm stationId={selection.id} />
+        <StationForm key={selection.id} stationId={selection.id} />
       ) : (
         <div className="text-neutral-400 text-sm">
           {selection.kind} {selection.id} (no form yet)
