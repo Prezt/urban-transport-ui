@@ -2,6 +2,7 @@
 
 import { useSelection } from "@/ui/hooks/useSelection";
 import { StationForm } from "@/ui/forms/StationForm";
+import { RouteForm } from "@/ui/forms/RouteForm";
 
 export function DetailPanel() {
   const { selection } = useSelection();
@@ -16,9 +17,7 @@ export function DetailPanel() {
       ) : selection.kind === "station" ? (
         <StationForm key={selection.id} stationId={selection.id} />
       ) : (
-        <div className="text-neutral-400 text-sm">
-          {selection.kind} {selection.id} (no form yet)
-        </div>
+        <RouteForm key={selection.id} routeId={selection.id} />
       )}
     </aside>
   );

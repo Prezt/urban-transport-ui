@@ -1,9 +1,9 @@
 import type { Collection, Document } from "mongodb";
 import { getDb } from "./mongo";
-import type { Station } from "@/domain/types";
+import type { Route, Station } from "@/domain/types";
 
 export type StationDoc = Station;
-export type RouteDoc = Document;
+export type RouteDoc = Route;
 export type TransferDoc = Document;
 
 export async function stationsCollection(): Promise<Collection<StationDoc>> {
