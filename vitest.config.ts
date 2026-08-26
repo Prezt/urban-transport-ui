@@ -6,6 +6,13 @@ export default defineConfig({
     environment: "node",
     globals: false,
     testTimeout: 30000,
+    exclude: [
+      "**/node_modules/**",
+      "**/.git/**",
+      "**/.claude/**",
+      "**/.superpowers/**",
+      "**/.next/**",
+    ],
   },
   resolve: {
     alias: { "@": path.resolve(__dirname, "./src") },
