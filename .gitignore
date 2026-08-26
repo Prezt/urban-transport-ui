@@ -10,3 +10,5 @@ next-env.d.ts
 .superpowers/
 package-lock.json
 *.tsbuildinfo
+.claude/settings.local.json
+.claude/worktrees/
