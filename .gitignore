@@ -1,1 +1,12 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+coverage
+.DS_Store
+next-env.d.ts
 .superpowers/
+package-lock.json
+*.tsbuildinfo
